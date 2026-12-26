@@ -20,6 +20,7 @@ export const page = (files) => `<!doctype html>
   li { border-top: 2px solid var(--ink); }
   li > * { display: flex; justify-content: space-between; gap: 1rem; padding: .9rem 0; color: inherit; overflow-wrap: anywhere; }
   li span:last-child { flex: none; font-variant-numeric: tabular-nums; }
+  #sent:not(:empty) { margin-top: 1rem; }
   progress { display: block; width: 100%; height: .5rem; padding: 0; margin: 0 0 .75rem; accent-color: var(--accent); }
 </style>
 <h1>handover</h1>
