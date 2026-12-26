@@ -2,6 +2,8 @@
 
 **Move files between your phone and your computer. Scan, done.**
 
+▶ **[Watch the 30-second video](https://youtube.com/shorts/W2HIWWQKvpU)**
+
 ![handover in a terminal, next to the page on a phone](https://raw.githubusercontent.com/lxap-dev/handover/main/docs/preview.png)
 
 You need [Node.js](https://nodejs.org) 20 or newer on the computer. The phone needs nothing but its camera.
