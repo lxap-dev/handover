@@ -1,0 +1,39 @@
+{
+  "name": "@lxap-dev/handover",
+  "version": "0.1.0",
+  "description": "Move files between your phone and your computer. Scan a QR code, done. No app, no account, no cloud.",
+  "keywords": [
+    "file-transfer",
+    "qr-code",
+    "lan",
+    "wifi",
+    "phone",
+    "airdrop-alternative",
+    "cli",
+    "file-sharing"
+  ],
+  "license": "MIT",
+  "author": "Lxap",
+  "homepage": "https://github.com/lxap-dev/handover#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxap-dev/handover.git"
+  },
+  "type": "module",
+  "bin": {
+    "handover": "bin/handover.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
